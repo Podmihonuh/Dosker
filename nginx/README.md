@@ -297,6 +297,9 @@ micro /usr/share/nginx/html/index.html
 ```
 отредайтируйте и сохраните по `Ctrl+S` и выйти из режима редактирования по `Ctrl+Q` или `F4`
 
+![cd](./{2CB6F2D3-C714-4EED-B02F-DB8C7D2839CF}.png)
+**redacted by AI**
+
 [Проверить изменения на открытой странице >>](http://localhost:82/)
 
 Выйти из контейнера:
