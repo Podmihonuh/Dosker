@@ -17,3 +17,33 @@
 [Jira](./Jirnost/README.md)
 
 [LibertyDB](./LibreriDB/README.md)
+
+[FileServer](./FileServer/README.md)
+
+[MySQL](./ItsMySQL/README.md)
+
+[Metasploitable](./Metalpinger/README.md)
+
+[MongoDB](./Mongolz/README.md)
+
+[Monitoring](./MonitoringPC/README.md)
+
+[NodensJS](./NodensJS/README.md)
+
+[Ollama](./OllamaAI/README.md)
+
+[Piton](./Piton/README.md)
+
+[Portainer](./Portmaster/README.md)
+
+[PostgreSQL](./PostgruSQL/README.md)
+
+[Rediska](./Rediska/README.md)
+
+[SquidwardProxy](./SquidwardProxy/README.md)
+
+[SpeedTester](./TestNaSpid/README.md)
+
+[UbuntaWSL V Ubunte](./UbuntuWSLWhat/README.md)
+
+[cADvision](./cADvision/README.md)
