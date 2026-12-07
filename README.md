@@ -2,8 +2,6 @@
 
 [nginx](./nginx/README.md)
 
-[SiteForNginx](./NginxSite/README.md)
-
 [DOOM](./DoomSlayersGame/README.md)
 
 [Apache](./AH64-A%20Apache/README.md)
