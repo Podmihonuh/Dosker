@@ -51,6 +51,7 @@ docker run -d \
   -p 8084:8080 \
   adminer:latest
 ```
+![b](./{70A30C5C-7BF8-4737-9EEF-C44A6E066A6F}.png)
 [Откройте в браузере: http://localhost:8084](http://localhost:8084)
 
 ![a](./{7274D03E-AAB6-4768-972E-E0E576880667}.png)
