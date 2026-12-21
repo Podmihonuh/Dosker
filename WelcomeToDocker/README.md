@@ -48,6 +48,9 @@ netstat -aon | findstr :8088
 ```shell
 docker run -d -p 8088:80 --name welcome-to-docker docker/welcome-to-docker
 ```
+
+![1](./{A7085223-D55B-4516-BAA8-7B5D2FC3A679}.png)
+
 Проверка: открыть http://localhost:8088 в браузере
 
 ![ye]({6AC9D269-7489-4115-A87C-36112F01B5C1}.png)
@@ -56,6 +59,7 @@ docker run -d -p 8088:80 --name welcome-to-docker docker/welcome-to-docker
 ```shell
 docker exec -it welcome-to-docker /bin/sh
 ```
+
 Повыполнять разные команды:
 
 Показать ин-фу по ОС
@@ -72,10 +76,17 @@ top
 ```shell
 tree
 ```
+
+![0](./{20965A8C-8EAE-41FC-9A34-3830CD97EB22}.png)
+
 Обновить источники приложений
 ```shell
 apk update && apk upgrade
 ```
+
+![3](./{F508AA1D-5AB1-4923-ACF0-AD78673E428F}.png)
+![4](./{532EFB66-0A73-45D4-A5F2-D3D70F4FDE1A}.png)
+
 Установить приложение и запустить приложение
 ```shell
 apk add fastfetch && fastfetch
